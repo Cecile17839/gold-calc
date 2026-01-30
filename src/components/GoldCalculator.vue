@@ -1,7 +1,7 @@
 <template>
     <div class="card">
       <h2>{{ purity }} GOLD CALCULATOR</h2>
-      <h4>{{ purity }} Please input the gold gram/s you have.</h4>
+      <h4> Please input the gold gram/s you have.</h4>
       <p>Gold Rate: ₱{{ rate }} / gram</p>
   
       <label>Grams</label>
