@@ -17,7 +17,7 @@
     emits: ["logged-in"],
     data() {
       return {
-        username: "admin",
+        username: "customer",
         password: "1234"
       };
     },

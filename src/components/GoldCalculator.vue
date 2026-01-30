@@ -1,7 +1,7 @@
 <template>
     <div class="card">
-      <h2>{{ purity }} Gold Calculator</h2>
-  
+      <h2>{{ purity }} GOLD CALCULATOR</h2>
+      <h4>{{ purity }} Please input the gold gram/s you have.</h4>
       <p>Gold Rate: ₱{{ rate }} / gram</p>
   
       <label>Grams</label>
@@ -11,9 +11,9 @@
   
       <div v-if="receipt" class="receipt">
         <hr />
-        <p><strong>Receipt</strong></p>
+        <p><strong>Breakdown for your gold</strong></p>
         <p>Gold Price: ₱{{ goldPrice.toFixed(2) }}</p>
-        <p>Making Charge (3%): ₱{{ makingCharge.toFixed(2) }}</p>
+        <p>Making Charge: ₱{{ makingCharge.toFixed(2) }}</p>
         <p>Subtotal: ₱{{ subtotal.toFixed(2) }}</p>
         <p>VAT (12%): ₱{{ vat.toFixed(2) }}</p>
         <hr />
